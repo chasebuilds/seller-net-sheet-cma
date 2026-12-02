@@ -3,7 +3,7 @@
 [![CI](https://github.com/chasebuilds/seller-net-sheet-cma/actions/workflows/ci.yml/badge.svg)](https://github.com/chasebuilds/seller-net-sheet-cma/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-**A listing agent's net sheet, buyer cash-to-close estimate and CMA listing presentation. It runs in your browser and prints to PDF. Nothing is uploaded.**
+**A listing agent's net sheet, buyer cash-to-close estimate and CMA listing presentation. It runs in your browser and prints to PDF. Your files are not uploaded.**
 
 **Live demo: https://chasebuilds.github.io/seller-net-sheet-cma/**
 
